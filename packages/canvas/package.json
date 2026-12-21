@@ -1,0 +1,21 @@
+{
+  "name": "@braidflow/canvas",
+  "version": "0.1.0",
+  "description": "Zero-dependency Canvas 2D layout and viewport renderer for Braidflow",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "dependencies": {
+    "@braidflow/core": "workspace:*"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  }
+}

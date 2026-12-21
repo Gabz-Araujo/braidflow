@@ -1,0 +1,18 @@
+{
+  "name": "braidflow-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Creative, high-density flow visualization library built with TypeScript and Canvas 2D",
+  "scripts": {
+    "dev": "pnpm --filter @braidflow/playground dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.2",
+    "vite": "^6.2.2",
+    "vitest": "^3.0.9"
+  }
+}

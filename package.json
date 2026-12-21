@@ -2,6 +2,7 @@
   "name": "braidflow-monorepo",
   "private": true,
   "version": "0.1.0",
+  "license": "MIT",
   "description": "Creative, high-density flow visualization library built with TypeScript and Canvas 2D",
   "scripts": {
     "dev": "pnpm --filter @braidflow/playground dev",

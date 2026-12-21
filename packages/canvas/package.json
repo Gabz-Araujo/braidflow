@@ -1,6 +1,7 @@
 {
   "name": "@braidflow/canvas",
   "version": "0.1.0",
+  "license": "MIT",
   "description": "Zero-dependency Canvas 2D layout and viewport renderer for Braidflow",
   "type": "module",
   "main": "./dist/index.js",

@@ -1,6 +1,7 @@
 {
   "name": "@braidflow/core",
   "version": "0.1.0",
+  "license": "MIT",
   "description": "Semantic Flow Intermediate Representation and TypeScript builder for Braidflow",
   "type": "module",
   "main": "./dist/index.js",
